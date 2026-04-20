@@ -1,9 +1,10 @@
 [
 
-{"Jugador":"Gustave","nombre":"Gustve","vida": 14,"monococos":0,"danosMultiplicador":1.0,"segundosVisibles":3,"monocosPorParry":2,"ataquesString":["Estocada Selecta","Potenciación","Sobrecarga"]},
-{"Jugador":"Lune","nombre":"lune","vida": 10,"monococos":0,"danosMultiplicador":1.0,"segundosVisibles":4,"monocosPorParry":1,"ataquesString":["Gommage","Potenciación","Sobrecarga"]},
-{"Jugador":"Maelle","nombre":"Maelle","vida": 1,"monococos":0,"danosMultiplicador":1.15,"segundosVisibles":3,"monocosPorParry":1,"ataquesString":["Estocada Selecta","Gommage","Sobrecarga"]},
-{"Jugador":"Sciel","nombre":"Sciel","vida": 10,"monococos":1,"danosMultiplicador":1.0,"segundosVisibles":3,"monocosPorParry":2,"ataquesString":["Estocada Selecta","Potenciación","Gommage"]}
+{"Jugador":"Gustave","nombre":"Gustave","vida": 14,"monocos":0,"danosMultiplicador":1.0,"segundosVisibles":3,"monocosPorParry":2,"ataquesString":["Para aquellos que vengan después","triple golpe","Sobrecarga"]},
+{"Jugador":"Lune","nombre":"Lune","vida": 10,"monocos":0,"danosMultiplicador":1.0,"segundosVisibles":4,"monocosPorParry":1,"ataquesString":["Ascua","Carámbano","Rayo"]},
+{"Jugador":"Maelle","nombre":"Maelle","vida": 1,"monocos":0,"danosMultiplicador":1.15,"segundosVisibles":3,"monocosPorParry":1,"ataquesString":["Estocada Selecta","Gommage","Pintar muerte"]},
+{"Jugador":"Sciel","nombre":"Sciel","vida": 10,"monocos":1,"danosMultiplicador":1.0,"segundosVisibles":3,"monocosPorParry":2,"ataquesString":["Carta blanca","Guadaña fugaz","Potenciación"]},
+{"Jugador":"Verso","nombre":"Verso","vida": 7,"monocos":0,"danosMultiplicador":1.0,"segundosVisibles":3,"monocosPorParry":1,"ataquesString":["Ataque X","Tormenta de espadas","Última oportunidad"]}
 
 
 
